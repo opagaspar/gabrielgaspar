@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gabriel Gaspar | Portfólio</title>
+
+<meta name="description" content="Portfólio de Gabriel Gaspar — técnico de enfermagem e estudante de tecnologia interessado em UX/UI e desenvolvimento front-end.">
+
+<meta property="og:title" content="Gabriel Gaspar | Portfólio">
+<meta property="og:description" content="Projetos, carreira e contatos de Gabriel Gaspar.">
+<meta property="og:image" content="https://i.imgur.com/3EcFUil.jpeg">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+/* LOADER */
+
+#loader{
+position:fixed;
+width:100%;
+height:100vh;
+background:#0b0014;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+z-index:999;
+letter-spacing:2px;
+}
+
+/* FUNDO AURORA */
+
+body{
+
+background:linear-gradient(120deg,#0b0014,#1a0028,#3b0066,#1a0028);
+
+background-size:300% 300%;
+
+animation:aurora 18s ease infinite;
+
+color:white;
+
+scroll-behavior:smooth;
+
+}
+
+@keyframes aurora{
+
+0%{background-position:0% 50%}
+
+50%{background-position:100% 50%}
+
+100%{background-position:0% 50%}
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+
+top:0;
+
+width:100%;
+
+padding:20px;
+
+display:flex;
+
+justify-content:center;
+
+background:rgba(0,0,0,0.35);
+
+backdrop-filter:blur(10px);
+
+z-index:10;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin:0 15px;
+
+font-size:14px;
+
+opacity:0.8;
+
+transition:0.3s;
+
+}
+
+nav a:hover{
+opacity:1;
+}
+
+/* HERO */
+
+header{
+
+text-align:center;
+
+padding-top:120px;
+
+padding-bottom:80px;
+
+}
+
+.avatar{
+
+width:150px;
+
+height:150px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+margin-bottom:20px;
+
+box-shadow:0 0 25px #9a5cff;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0)}
+
+50%{transform:translateY(-4px)}
+
+100%{transform:translateY(0)}
+
+}
+
+h1{
+font-size:32px;
+}
+
+.subtitle{
+opacity:0.7;
+margin-top:8px;
+}
+
+/* LINKS */
+
+.links{
+
+margin-top:25px;
+
+}
+
+.link{
+
+display:inline-block;
+
+margin:8px;
+
+padding:12px 20px;
+
+border-radius:8px;
+
+background:#6a00ff;
+
+color:white;
+
+text-decoration:none;
+
+transition:0.3s;
+
+}
+
+.link:hover{
+
+background:#8c3cff;
+
+transform:scale(1.08);
+
+}
+
+/* SEÇÕES */
+
+section{
+
+max-width:900px;
+
+margin:auto;
+
+padding:80px 20px;
+
+}
+
+h2{
+
+margin-bottom:20px;
+
+font-size:24px;
+
+}
+
+/* PROJETOS */
+
+.projects{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.project{
+
+background:rgba(255,255,255,0.05);
+
+padding:20px;
+
+border-radius:10px;
+
+transition:0.3s;
+
+}
+
+.project:hover{
+
+transform:translateY(-6px);
+
+background:rgba(255,255,255,0.08);
+
+}
+
+/* TIMELINE */
+
+.timeline{
+
+border-left:2px solid #8c3cff;
+
+padding-left:20px;
+
+}
+
+.timeline div{
+
+margin-bottom:20px;
+
+}
+
+/* BOTAO WHATSAPP */
+
+.whatsapp{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+background:#25D366;
+
+color:white;
+
+padding:14px;
+
+border-radius:50%;
+
+font-size:22px;
+
+text-decoration:none;
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:40px;
+
+opacity:0.6;
+
+font-size:13px;
+
+}
+
+/* ANIMAÇÃO SCROLL */
+
+.hidden{
+
+opacity:0;
+
+transform:translateY(20px);
+
+transition:all 0.8s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="loader">
+Loading...
+</div>
+
+<nav>
+
+<a href="#sobre">Sobre</a>
+<a href="#projetos">Projetos</a>
+<a href="#carreira">Carreira</a>
+<a href="#contato">Contato</a>
+
+</nav>
+
+<header>
+
+<img src="https://i.imgur.com/3EcFUil.jpeg" class="avatar">
+
+<h1>Gabriel Gaspar</h1>
+
+<p class="subtitle">
+Técnico de enfermagem • Estudante de tecnologia
+</p>
+
+<div class="links">
+
+<a class="link" href="https://github.com/opagaspar">
+<i class="fab fa-github"></i> GitHub
+</a>
+
+<a class="link" href="https://www.linkedin.com/in/gabrielgasparzs/">
+<i class="fab fa-linkedin"></i> LinkedIn
+</a>
+
+<a class="link" href="https://www.instagram.com/opagaspar_/">
+<i class="fab fa-instagram"></i> Instagram
+</a>
+
+</div>
+
+</header>
+
+<section id="sobre" class="hidden">
+
+<h2>Sobre mim</h2>
+
+<p>
+
+Sou técnico de enfermagem com interesse em tecnologia, UX/UI design e desenvolvimento front-end.  
+Atualmente desenvolvendo projetos para transição de carreira para a área de tecnologia.
+
+</p>
+
+</section>
+
+<section id="projetos" class="hidden">
+
+<h2>Projetos</h2>
+
+<div class="projects">
+
+<div class="project">
+<strong>Portfólio pessoal</strong>
+<p>Site desenvolvido em HTML, CSS e JavaScript.</p>
+</div>
+
+<div class="project">
+<strong>Projeto UI Design</strong>
+<p>Interfaces criadas utilizando Figma.</p>
+</div>
+
+<div class="project">
+<strong>Estudos Front-end</strong>
+<p>Experimentos com animações e layouts modernos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="carreira" class="hidden">
+
+<h2>Carreira</h2>
+
+<div class="timeline">
+
+<div>
+<strong>2025 – Atual</strong>
+<p>Técnico de enfermagem em centro cirúrgico.</p>
+</div>
+
+<div>
+<strong>2026</strong>
+<p>Estudos em UX/UI e desenvolvimento front-end.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contato" class="hidden">
+
+<h2>Contato</h2>
+
+<p>Email: Gabriel.Gaspar8794@hotmail.com</p>
+
+</section>
+
+<footer>
+
+© 2026 Gabriel Gaspar
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5511983930646">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+/* LOADER */
+
+window.addEventListener("load",function(){
+document.getElementById("loader").style.display="none";
+});
+
+/* SCROLL ANIMATION */
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".hidden").forEach(el=>observer.observe(el));
+
+</script>
+
+</body>
+</html>
